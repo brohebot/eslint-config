@@ -4,6 +4,11 @@
   "description": "@singularit/eslint-config-vue",
   "author": "singularIT GmbH <info@singular-it.de> (https://www.singular-it.de)",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/singularit-de/eslint-config.git",
+    "directory": "configs/vue"
+  },
   "homepage": "https://github.com/singularit-de/eslint-config#readme",
   "bugs": {
     "url": "https://github.com/singularit-de/eslint-config/issues"
